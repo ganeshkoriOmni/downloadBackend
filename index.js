@@ -11,6 +11,7 @@ const hybrisPath = 'Hybris';
 const softwaresPath = 'Softwares';
 const documentsPath = 'Documents';
 const frontendPath = 'http://localhost:5173';
+const frontendPathW3 = 'https://download-omni.w3spaces-preview.com';
 const port = 5000;
 
 
@@ -42,7 +43,7 @@ const errorData = {
 // Express setup
 app.use(express.json());
 app.use(cors({
-    origin: frontendPath // React frontend URL
+    origin: frontendPathW3 // React frontend URL
 }));
 
 // Sample route to check if the backend is working
